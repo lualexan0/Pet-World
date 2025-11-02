@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+
+.logo {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-direction: row-reverse;
+    gap: 10px;
+    color:#3c184e;
+    font-size: 25px;
+    font-weight: bold;
+    padding: 15px; 
+}
+
+.logo img{
+    height: 40px;
+    width: auto;
+}
+
+.banner{
+    background-image: url('img/banner-topo.jpg');
+    background-size: cover;       
+    background-position: center;
+    height: 600px;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color:#3c184e;
+}
+
+.topo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #dad4d471;
+    width: 800px;
+    height: 350px;
+    border-radius: 10px;
+    box-shadow: inset 0 4px 10px #1f26875e;
+    gap: 50px;
+    text-align: center;
+    font-size: 25px;
+}
+
+.topo img{
+    width: 20px;
+    height: auto;
+}
+
+.topo a{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    width: 200px;
+    font-size: 15px;
+    color: aliceblue;
+    background-color: #3c184e;
+    border-radius: 15px;
+    gap: 2px;
+}
+
+
+.seção-serviços{
+    color:#3c184e;
+    text-align: center;
+    font-size: 25px;
+    
+    
+    max-width: 900px; 
+    margin: 40px auto; 
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+
+.servicos-lista {
+    list-style: none; 
+    padding-left: 0;  
+    margin-bottom: 30px; 
+}
+
+.servicos-lista li{
+    font-size: 20px;
+    color:#3c184e;
+    padding: 10px; 
+    
+    
+    text-align: left; 
+    padding-left: 30px; 
+    line-height: 1.6;
+}
+
+
+.servicos-lista li::before {
+    content: '■';
+    position: absolute;
+    left: 0;
+    top: 12px; 
+    color: #3c184e; 
+    font-size: 0.8rem; 
+}
+
+.servicos-lista li strong {
+    color:#3c184e; 
+}
+
+
+
+.galeria-container {
+    display: flex; 
+    width: 100%;
+    height: auto; 
+    border-radius: 12px; 
+
+}
+
+
+
+.galeria-item img {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    
+    border-right: 2px solid #ffffff; 
+    
+}
+
+
+
+.seção-redes {
+   
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-wrap: wrap;
+
+   color: #fff;
+   text-align: center;
+   
+    font-size: 25px;
+    background-color: #3c184e;
+    height: 500px;
+    width: auto;
+    box-shadow: 0 2px 8px rgba(205, 11, 11, 0.1);
+
+    padding-top: 10px;
+}
+.redes-sociais {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   
+
+}
+.redes-sociais img{
+    width: 50px;
+    height: auto;
+    padding: 10px;
+}
+.box-servicos-img img{
+
+    
+    border-radius: 12px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+}
